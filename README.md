@@ -1,4 +1,7 @@
-## Hi there 👋
+# The BombSquad 🐲
+
+*I'm a game developer, video game modder, reverse engineerer, and vintage tech enthusiast. I tend to work on projects relating to those interests!*
+
 
 <!--
 **TheBombSquad/TheBombSquad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
